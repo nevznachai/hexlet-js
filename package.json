@@ -1,0 +1,25 @@
+{
+  "name": "hexlet",
+  "type": "commonjs",
+  "version": "1.0.0",
+  "description": "study at hexlet",
+  "homepage": "https://github.com/nevznachai/hexlet-js#readme",
+  "bugs": {
+    "url": "https://github.com/nevznachai/hexlet-js/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nevznachai/hexlet-js.git"
+  },
+  "license": "ISC",
+  "author": "nevznachai",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "loadash": "^1.0.0",
+    "lodash": "^4.17.21"
+  },
+  "keywords": []
+}
